@@ -17,7 +17,7 @@ dependencies {
     implementation("org.jetbrains.compose.material3:material3:1.9.0")
 
     testImplementation("junit:junit:4.13.2")
-    testImplementation("org.jetbrains.compose.ui:ui-test-desktop:1.12.2")
+    testImplementation("org.jetbrains.compose.ui:ui-test-desktop:1.13.0")
     testImplementation("org.jetbrains.compose.ui:ui-test-junit4:1.12.2")
 }
 
