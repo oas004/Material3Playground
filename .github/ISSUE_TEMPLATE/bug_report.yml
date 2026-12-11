@@ -1,0 +1,89 @@
+name: Bug report
+description: Report a reproducible problem with Material3Playground
+title: "[Bug]: "
+labels:
+  - bug
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Thanks for helping improve Material3Playground. Please search existing issues before submitting a new report.
+
+  - type: textarea
+    id: description
+    attributes:
+      label: What happened?
+      description: Describe the problem and what you were doing when it occurred.
+    validations:
+      required: true
+
+  - type: textarea
+    id: reproduction
+    attributes:
+      label: Steps to reproduce
+      description: Provide the smallest reliable set of steps that demonstrates the problem.
+      value: |
+        1.
+        2.
+        3.
+    validations:
+      required: true
+
+  - type: textarea
+    id: expected-behavior
+    attributes:
+      label: Expected behavior
+      description: What did you expect to happen instead?
+    validations:
+      required: true
+
+  - type: input
+    id: app-version
+    attributes:
+      label: Application version
+      description: Enter the release version or, for a source build, the commit SHA.
+      placeholder: "1.6.0 or dafcf4a"
+    validations:
+      required: true
+
+  - type: dropdown
+    id: install-method
+    attributes:
+      label: Installation method
+      options:
+        - macOS DMG
+        - Debian package (.deb)
+        - RPM package (.rpm)
+        - Built from source
+        - Other
+    validations:
+      required: true
+
+  - type: input
+    id: operating-system
+    attributes:
+      label: Operating system
+      description: Include the OS name, version, and CPU architecture.
+      placeholder: "macOS 15.1, Apple silicon"
+    validations:
+      required: true
+
+  - type: input
+    id: jdk-version
+    attributes:
+      label: JDK version
+      description: For source builds, paste the first line from `java -version`. This is not needed for packaged apps.
+      placeholder: "openjdk version 17.0.13"
+
+  - type: textarea
+    id: logs
+    attributes:
+      label: Relevant log output
+      description: Paste any relevant errors or stack traces. Remove sensitive information first.
+      render: shell
+
+  - type: textarea
+    id: additional-context
+    attributes:
+      label: Additional context
+      description: Add screenshots or any other information that may help diagnose the problem.
