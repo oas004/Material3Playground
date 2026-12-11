@@ -1,29 +1,15 @@
 *.iml
-.gradle
-/idea
-/local.properties
-/.idea/caches
-/.idea/libraries
-/.idea/modules.xml
-/.idea/workspace.xml
-/.idea/navEditor.xml
-/.idea/assetWizardSettings.xml
-/.idea/markdown-navigator-enh.xml
-/.idea/markdown-navigator.xml
-/.idea/shelf/
 .DS_Store
-*/build
-/captures
-.externalNativeBuild
-.cxx
 
-/src/build
+# Gradle and Kotlin generated files
+.gradle/
+.kotlin/
+build/
 
-**/.idea/**
-
-# Local configuration file (sdk path, etc)
+# IDE and local configuration
+.idea/
 local.properties
 
-# Build folder
-**/build/**
+# Local Claude Code worktrees (shared settings may still be committed)
+.claude/worktrees/
 
